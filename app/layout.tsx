@@ -9,8 +9,9 @@ import { ThemeProvider } from "@/components/theme-provider"
 const inter = Inter({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "Anime Collection",
-  description: "Personal anime image and video collection website",
+  title: "Anime Collection | EdgeOne Makers",
+  description: "Personal anime image and video collection website · Demo only · EdgeOne Makers",
+  keywords: "EdgeOne Makers, Demo only",
     generator: 'v0.dev'
 }
 
